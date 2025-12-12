@@ -1,0 +1,92 @@
+{
+    "meta": {
+        "version": 3,
+        "created_at": 1765214428.3891454,
+        "timestamp": 1765531281.5537257
+    },
+    "global_stats": {
+        "total_kills": 217,
+        "total_deaths": 5,
+        "playtime_seconds": 1668.6899999999832,
+        "runs_started": 63,
+        "max_wave_ever": 0,
+        "powerups_collected": 137
+    },
+    "leaderboard": [
+        {
+            "player": "default",
+            "score": 257,
+            "difficulty": "easy"
+        },
+        {
+            "player": "default",
+            "score": 234,
+            "difficulty": "medium"
+        },
+        {
+            "player": "default",
+            "score": 165,
+            "difficulty": "easy"
+        },
+        {
+            "player": "default",
+            "score": 160,
+            "difficulty": "easy"
+        },
+        {
+            "player": "default",
+            "score": 147,
+            "difficulty": "easy"
+        },
+        {
+            "player": "default",
+            "score": 115,
+            "difficulty": "easy"
+        },
+        {
+            "player": "default",
+            "score": 108,
+            "difficulty": "easy"
+        },
+        {
+            "player": "default",
+            "score": 107,
+            "difficulty": "easy"
+        },
+        {
+            "player": "default",
+            "score": 107,
+            "difficulty": "easy"
+        },
+        {
+            "player": "default",
+            "score": 100,
+            "difficulty": "easy"
+        }
+    ],
+    "players": {
+        "default": {
+            "stats": {
+                "total_kills": 217,
+                "total_deaths": 5,
+                "playtime_seconds": 1668.6899999999832,
+                "runs_started": 63,
+                "max_wave": 0,
+                "powerups_collected": 137
+            },
+            "highscores": {
+                "easy": 945,
+                "medium": 234,
+                "hard": 5,
+                "progressive": 73
+            }
+        }
+    },
+    "preferences": {
+        "vol_music": 0.0,
+        "vol_sfx": 0.15000000000000002,
+        "fullscreen": false,
+        "last_difficulty": 1
+    },
+    "active_session": null
+}

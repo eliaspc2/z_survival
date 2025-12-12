@@ -1,0 +1,57 @@
+{
+    "meta": {
+        "version": 3,
+        "created_at": 1765454053.4355526,
+        "timestamp": 1765456070.9739995
+    },
+    "global_stats": {
+        "total_kills": 8,
+        "total_deaths": 1,
+        "playtime_seconds": 45.10699999999973,
+        "runs_started": 3,
+        "max_wave_ever": 0,
+        "powerups_collected": 4
+    },
+    "leaderboard": [
+        {
+            "player": "default",
+            "score": 81,
+            "difficulty": "progressive"
+        },
+        {
+            "player": "default",
+            "score": 0,
+            "difficulty": "progressive"
+        },
+        {
+            "player": "default",
+            "score": 0,
+            "difficulty": "progressive"
+        }
+    ],
+    "players": {
+        "default": {
+            "stats": {
+                "total_kills": 8,
+                "total_deaths": 1,
+                "playtime_seconds": 45.10699999999973,
+                "runs_started": 3,
+                "max_wave": 0,
+                "powerups_collected": 4
+            },
+            "highscores": {
+                "easy": 0,
+                "medium": 0,
+                "hard": 0,
+                "progressive": 81
+            }
+        }
+    },
+    "preferences": {
+        "vol_music": 0.5,
+        "vol_sfx": 0.5,
+        "fullscreen": false,
+        "last_difficulty": 4
+    },
+    "active_session": null
+}
